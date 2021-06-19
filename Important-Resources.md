@@ -3,8 +3,6 @@ Welcome to the WeatherApp wiki!
 Few important links for this app
 
 ***
-***
-
 
 https://github.com/erikflowers/weather-icons --> install it to React App to get icons
 
